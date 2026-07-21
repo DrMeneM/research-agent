@@ -1,4 +1,4 @@
-from app.database import init_database, mark_analyzed
+from app.database import init_database, update_status, save_paper
 from app.logger import logger
 from app.agents.profile import build_profile
 from app.agents.discovery import discover
@@ -21,12 +21,15 @@ def run():
     papers = discover()
 
     logger.info(f"Discovered {len(papers)} new papers")
-    
+
     if not papers:
         logger.info("No new papers found")
         return
 
-    ranked = rank_papers(papers,top_k=10)
+    ranked = rank_papers(
+        papers,
+        top_k=10
+    )
 
     analyses = []
 
@@ -36,7 +39,10 @@ def run():
 
         analysis = analyze_paper(paper)
 
-        mark_analyzed(paper["url"])
+        save_paper(
+            paper,
+            analysis
+        )
 
         analyses.append(
             {
@@ -47,9 +53,22 @@ def run():
 
 
     messages = format_report(analyses)
+    
+    logger.info(f"Number of Telegram messages generated: {len(messages)}")
 
+    for i, message in enumerate(messages):
+        logger.info(f"Telegram message {i+1} length: {len(message)}")
+        
     for message in messages:
         send_message(message)
+
+
+    for item in ranked[:5]:
+
+        update_status(
+            item["paper"]["arxiv_id"],
+            "sent"
+        )
 
 
     logger.info(f"Loaded {len(profile)} papers")

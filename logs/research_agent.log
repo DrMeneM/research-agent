@@ -1,0 +1,17 @@
+2026-07-21 14:28:36.486 | INFO     | app.main:run:13 - Starting research agent
+2026-07-21 14:28:36.490 | INFO     | app.main:run:17 - Database initialized
+2026-07-21 14:28:36.494 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: moiré exciton
+2026-07-21 14:28:36.576 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: twisted bilayer
+2026-07-21 14:28:36.645 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: van der Waals heterostructure
+2026-07-21 14:28:36.715 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: 2D materials excitons
+2026-07-21 14:28:36.775 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: ultrafast spectroscopy
+2026-07-21 14:28:36.835 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: photoemission microscopy
+2026-07-21 14:28:36.898 | INFO     | app.agents.discovery:discover:36 - Found 53 papers
+2026-07-21 14:28:36.898 | INFO     | app.main:run:23 - Discovered 53 new papers
+2026-07-21 14:28:36.901 | INFO     | app.agents.ranking:rank_papers:33 - Embedding new papers
+2026-07-21 14:28:39.868 | INFO     | app.agents.ranking:rank_papers:95 - Ranked 53 papers
+2026-07-21 15:00:33.611 | INFO     | app.main:run:57 - Number of Telegram messages generated: 2
+2026-07-21 15:00:33.611 | INFO     | app.main:run:60 - Telegram message 1 length: 3764
+2026-07-21 15:00:33.611 | INFO     | app.main:run:60 - Telegram message 2 length: 2344
+2026-07-21 15:00:34.273 | INFO     | app.main:run:74 - Loaded 13 papers
+2026-07-21 15:00:34.273 | INFO     | app.main:run:75 - Research agent finished

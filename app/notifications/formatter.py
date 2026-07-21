@@ -11,8 +11,12 @@ def format_report(analyses):
         paper = item["paper"]
         analysis = item["analysis"]
 
+        authors = ", ".join(paper["authors"])
+
         entry = (
-            f"📄 {paper['title']}\n\n"
+            f"📄 <a href='{paper['url']}'>{paper['title']}</a>\n\n"
+            f"👤 Authors:\n{authors}\n\n"
+            f"🔗 Paper:\n{paper['url']}\n\n"
             f"⭐ {analysis.get('recommendation', 'N/A')}\n\n"
             f"📝 {analysis.get('summary', '')}\n\n"
             f"🎯 Why relevant:\n"
@@ -22,11 +26,11 @@ def format_report(analyses):
 
         if len(current) + len(entry) > 4000:
             messages.append(current)
-            current = ""
+            current = header
 
         current += entry
 
-    if current:
+    if current != header:
         messages.append(current)
 
     return messages

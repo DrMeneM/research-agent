@@ -15,7 +15,8 @@ def send_message(message):
 
     payload = {
         "chat_id": TELEGRAM_CHAT_ID,
-        "text": message
+        "text": message,
+        "parse_mode": "HTML"
     }
 
     response = requests.post(

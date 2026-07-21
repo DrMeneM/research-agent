@@ -35,11 +35,10 @@ def search_arxiv(query,max_results=20):
                         " "
                     ),
 
-                "authors":
-                    [
+                "authors": ", ".join(
                         a.name
                         for a in entry.authors
-                    ],
+                    ),
 
                 "url":
                     entry.link,
@@ -61,10 +60,12 @@ def search_arxiv(query,max_results=20):
 
         identifier = paper["arxiv_id"]
 
-        if not paper_exists(identifier):
-            save_paper(paper)
+        exists = paper_exists(identifier)
 
-        if paper_analyzed(identifier):
+        #print(identifier, exists)
+
+        if not exists:
+            #print("ADDING", identifier)
             new_papers.append(paper)
 
 
