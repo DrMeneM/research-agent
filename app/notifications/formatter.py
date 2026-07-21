@@ -11,7 +11,7 @@ def format_report(analyses):
         paper = item["paper"]
         analysis = item["analysis"]
 
-        authors = ", ".join(paper["authors"])
+        authors = paper["authors"]
 
         entry = (
             f"📄 <a href='{paper['url']}'>{paper['title']}</a>\n\n"

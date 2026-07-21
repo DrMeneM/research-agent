@@ -10,9 +10,7 @@ load_dotenv(BASE_DIR / ".env")
 
 class Settings:
 
-    OPENAI_API_KEY = os.getenv(
-        "OPENAI_API_KEY"
-    )
+    OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 
     DATABASE_URL = os.getenv(
         "DATABASE_URL",
@@ -24,9 +22,11 @@ class Settings:
         "Researcher"
     )
 
-    SCHOLAR_ID = os.getenv(
-        "SCHOLAR_ID"
-    )
+    SCHOLAR_ID = os.getenv("SCHOLAR_ID")
+
+    TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
+
+    TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
 
 
 settings = Settings()

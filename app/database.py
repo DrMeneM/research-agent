@@ -1,4 +1,5 @@
 import sqlite3
+import json
 
 DB_PATH = "./data/research.db"
 
@@ -106,12 +107,12 @@ def save_paper(paper, analysis=None):
         (
             paper["arxiv_id"],
             paper["title"],
-            paper["authors"],
+            json.dumps(paper["authors"]),
             paper["abstract"],
             paper["url"],
             paper["published"],
             paper["source"],
-            str(analysis) if analysis else None,
+            json.dumps(analysis) if analysis else None,
             "new"
         )
     )
@@ -139,6 +140,7 @@ def update_status(arxiv_id, status):
     conn.commit()
     conn.close()
 
+
 def get_top_papers(limit=10):
 
     conn = get_connection()
@@ -152,8 +154,12 @@ def get_top_papers(limit=10):
             authors,
             abstract,
             url,
+            published,
+            source,
+            relevance_score,
             analysis
         FROM papers
+        WHERE status IN ('analyzed','sent')
         ORDER BY relevance_score DESC
         LIMIT ?
         """,
@@ -164,21 +170,22 @@ def get_top_papers(limit=10):
 
     conn.close()
 
-    results = []
+    papers = []
 
     for row in rows:
 
-        results.append(
+        papers.append(
             {
                 "paper": {
                     "arxiv_id": row[0],
                     "title": row[1],
-                    "authors": row[2].split(", "),
+                    "authors": json.loads(row[2]),
                     "abstract": row[3],
-                    "url": row[4]
+                    "url": row[4],
+                    "published": row[5]
                 },
-                "analysis": eval(row[5]) if row[5] else {}
+                "analysis": json.loads(row[8]) if row[8] else {}
             }
         )
 
-    return results
+    return papers

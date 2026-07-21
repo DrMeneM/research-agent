@@ -5,7 +5,7 @@ from app.agents.discovery import discover
 from app.agents.ranking import rank_papers
 from app.agents.analyzer import analyze_paper
 from app.notifications.formatter import format_report
-from app.notifications.telegram import send_message
+from app.notifications.sender import send_message
 
 
 def run():
@@ -26,10 +26,7 @@ def run():
         logger.info("No new papers found")
         return
 
-    ranked = rank_papers(
-        papers,
-        top_k=10
-    )
+    ranked = rank_papers(papers,top_k=10)
 
     analyses = []
 
@@ -39,10 +36,7 @@ def run():
 
         analysis = analyze_paper(paper)
 
-        save_paper(
-            paper,
-            analysis
-        )
+        save_paper(paper,analysis)
 
         analyses.append(
             {
