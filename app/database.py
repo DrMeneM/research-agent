@@ -90,7 +90,7 @@ def save_paper(paper, analysis=None):
 
     cursor.execute(
         """
-        INSERT OR IGNORE INTO papers
+        INSERT INTO papers
         (
             arxiv_id,
             title,
@@ -99,10 +99,20 @@ def save_paper(paper, analysis=None):
             url,
             published,
             source,
+            relevance_score,
             analysis,
             status
         )
-        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+        ON CONFLICT(arxiv_id) DO UPDATE SET
+            relevance_score = excluded.relevance_score,
+            analysis = COALESCE(excluded.analysis, papers.analysis),
+            status = CASE
+                WHEN papers.status = 'sent' THEN 'sent'
+                WHEN excluded.analysis IS NOT NULL THEN 'analyzed'
+                ELSE papers.status
+            END
         """,
         (
             paper["arxiv_id"],
@@ -112,8 +122,9 @@ def save_paper(paper, analysis=None):
             paper["url"],
             paper["published"],
             paper["source"],
+            paper["relevance_score"],
             json.dumps(analysis) if analysis else None,
-            "new"
+            "analyzed" if analysis else "new"
         )
     )
 
@@ -182,7 +193,9 @@ def get_top_papers(limit=10):
                     "authors": json.loads(row[2]),
                     "abstract": row[3],
                     "url": row[4],
-                    "published": row[5]
+                    "published": row[5],
+                    "source": row[6],
+                    "relevance_score": row[7]
                 },
                 "analysis": json.loads(row[8]) if row[8] else {}
             }

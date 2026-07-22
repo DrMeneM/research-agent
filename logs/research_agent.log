@@ -15,3 +15,97 @@
 2026-07-21 15:00:33.611 | INFO     | app.main:run:60 - Telegram message 2 length: 2344
 2026-07-21 15:00:34.273 | INFO     | app.main:run:74 - Loaded 13 papers
 2026-07-21 15:00:34.273 | INFO     | app.main:run:75 - Research agent finished
+2026-07-21 17:54:11.640 | INFO     | app.main:run:17 - Starting research agent
+2026-07-21 17:54:11.646 | INFO     | app.main:run:21 - Database initialized
+2026-07-21 17:54:11.646 | INFO     | app.services.scholar:get_profile:10 - Trying Google Scholar
+2026-07-21 17:54:44.238 | INFO     | app.services.scholar:get_profile:76 - Google Scholar returned 17 publications
+2026-07-21 17:54:45.071 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: moiré exciton
+2026-07-21 17:54:45.333 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: twisted bilayer
+2026-07-21 17:54:45.574 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: van der Waals heterostructure
+2026-07-21 17:55:47.321 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: 2D materials excitons
+2026-07-21 17:56:33.605 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: ultrafast spectroscopy
+2026-07-21 17:57:18.744 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: photoemission microscopy
+2026-07-21 17:57:33.937 | INFO     | app.agents.discovery:discover:36 - Found 20 papers
+2026-07-21 17:57:33.937 | INFO     | app.main:run:27 - Discovered 20 new papers
+2026-07-21 17:57:33.945 | INFO     | app.agents.ranking:rank_papers:33 - Embedding new papers
+2026-07-21 17:57:35.135 | INFO     | app.agents.ranking:rank_papers:95 - Ranked 20 papers
+2026-07-21 17:57:35.136 | INFO     | app.main:run:46 - 0 papers above relevance threshold
+2026-07-21 17:57:35.136 | INFO     | app.main:run:114 - Loaded 17 papers
+2026-07-21 17:57:35.136 | INFO     | app.main:run:115 - Research agent finished
+2026-07-21 18:06:31.268 | INFO     | app.main:run:17 - Starting research agent
+2026-07-21 18:06:31.271 | INFO     | app.main:run:21 - Database initialized
+2026-07-21 18:06:31.276 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: moiré exciton
+2026-07-21 18:06:31.527 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: twisted bilayer
+2026-07-21 18:07:32.795 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: van der Waals heterostructure
+2026-07-21 18:08:34.586 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: 2D materials excitons
+2026-07-21 18:09:20.771 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: ultrafast spectroscopy
+2026-07-21 18:09:51.766 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: photoemission microscopy
+2026-07-21 18:09:51.962 | INFO     | app.agents.discovery:discover:36 - Found 10 papers
+2026-07-21 18:09:51.963 | INFO     | app.main:run:27 - Discovered 10 new papers
+2026-07-21 18:09:51.971 | INFO     | app.agents.ranking:rank_papers:33 - Embedding new papers
+2026-07-21 18:09:52.634 | INFO     | app.agents.ranking:rank_papers:95 - Ranked 10 papers
+2026-07-21 18:09:52.634 | INFO     | app.main:run:38 - 0.666 - Super-resolution imaging enabled by higher-order Bessel Gaussian beams in nanoscale optical structures
+2026-07-21 18:09:52.634 | INFO     | app.main:run:38 - 0.656 - Interface-Confined Superconductivity with Thickness-Independent Superfluid Stiffness in (Pb,Sn)Te/FeTe Bilayers
+2026-07-21 18:09:52.634 | INFO     | app.main:run:38 - 0.648 - Marginal-Fermi-Liquid-like Behavior without Pseudogap in Infinite-Layer Nickelates
+2026-07-21 18:09:52.634 | INFO     | app.main:run:38 - 0.640 - Non-equilibrium Effects in Vibrational Modes Pumped by Inelastic Tunneling
+2026-07-21 18:09:52.634 | INFO     | app.main:run:38 - 0.623 - Nematic Wigner crystals in rhombohedral multilayer graphene
+2026-07-21 18:09:52.634 | INFO     | app.main:run:38 - 0.608 - A Disconnected Superconducting Regime at the Parent Limit of Infinite-Layer Nickelates
+2026-07-21 18:09:52.634 | INFO     | app.main:run:38 - 0.594 - Period-dependent suppression of Fourier peaks for topography images: Analysis of periodicity of triple-step arrays on vicinal Si(h h m) surfaces
+2026-07-21 18:09:52.634 | INFO     | app.main:run:38 - 0.577 - Spatial resolution and point spread function of high-resolution scanning SQUID microscopy probes
+2026-07-21 18:09:52.634 | INFO     | app.main:run:38 - 0.535 - Operando observation of strain relaxation in fatigued pearlitic steel
+2026-07-21 18:09:52.634 | INFO     | app.main:run:38 - 0.530 - CuCrZr heat-sink irradiation performance reveals new challenges for thermonuclear fusion reactors
+2026-07-21 18:09:52.634 | INFO     | app.main:run:50 - 0 papers above relevance threshold
+2026-07-21 18:09:52.634 | INFO     | app.main:run:118 - Loaded 17 papers
+2026-07-21 18:09:52.634 | INFO     | app.main:run:119 - Research agent finished
+2026-07-21 18:44:32.582 | INFO     | app.main:run:17 - Starting research agent
+2026-07-21 18:44:32.586 | INFO     | app.main:run:21 - Database initialized
+2026-07-21 18:44:32.590 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: moiré exciton
+2026-07-21 18:44:32.987 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: twisted bilayer
+2026-07-21 18:44:33.431 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: van der Waals heterostructure
+2026-07-21 18:44:33.851 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: 2D materials excitons
+2026-07-21 18:44:34.262 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: ultrafast spectroscopy
+2026-07-21 18:44:34.617 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: photoemission microscopy
+2026-07-21 18:44:34.697 | INFO     | app.agents.discovery:discover:36 - Found 53 papers
+2026-07-21 18:44:34.698 | INFO     | app.main:run:27 - Discovered 53 new papers
+2026-07-21 18:44:34.706 | INFO     | app.agents.ranking:rank_papers:33 - Embedding new papers
+2026-07-21 18:44:37.816 | INFO     | app.agents.ranking:rank_papers:95 - Ranked 53 papers
+2026-07-21 18:44:37.816 | INFO     | app.main:run:38 - 0.825 - Topology and compact molecular orbitals in twisted bilayer WSe$_2$
+2026-07-21 18:44:37.816 | INFO     | app.main:run:38 - 0.759 - Contrasting $Γ$- and K-Valley Moiré Physics in Twisted Monolayer/Bilayer WSe$_2$
+2026-07-21 18:44:37.816 | INFO     | app.main:run:38 - 0.743 - Excitonic structure in CsPbBr$_3$ nanocubes, nanorods and nanoplatelets: the effect of dimensionality
+2026-07-21 18:44:37.816 | INFO     | app.main:run:38 - 0.738 - Ab initio time-dependent GW approach for nonequilibrium exciton-phonon coupled dynamics across momentum space
+2026-07-21 18:44:37.816 | INFO     | app.main:run:38 - 0.733 - Quantitative Theory for the Amplitude of Fluorescence Quantum Beats from Geminate Triplet-Pair Fusion
+2026-07-21 18:44:37.816 | INFO     | app.main:run:38 - 0.725 - Driven-dissipative superconductivity in moiré heterostructure without attraction
+2026-07-21 18:44:37.816 | INFO     | app.main:run:38 - 0.721 - Excitonic effects in the photocarriers dynamics of two-dimensional materials
+2026-07-21 18:44:37.816 | INFO     | app.main:run:38 - 0.717 - Gate-tunable giant anomalous Hall effect in magnetic topological insulator bilayer
+2026-07-21 18:44:37.816 | INFO     | app.main:run:38 - 0.696 - Orbit-resolved spin holography: role of Coulomb focusing in target-dependent polarization
+2026-07-21 18:44:37.816 | INFO     | app.main:run:38 - 0.673 - Position-dependent tight-binding model for Li impurities in monolayer and bilayer graphene
+2026-07-21 18:44:37.816 | INFO     | app.main:run:50 - 51 papers above relevance threshold
+2026-07-21 18:55:37.299 | INFO     | app.main:run:17 - Starting research agent
+2026-07-21 18:55:37.304 | INFO     | app.main:run:21 - Database initialized
+2026-07-21 18:55:37.304 | INFO     | app.services.scholar:get_profile:10 - Trying Google Scholar
+2026-07-21 18:56:12.307 | INFO     | app.services.scholar:get_profile:76 - Google Scholar returned 17 publications
+2026-07-21 18:56:13.147 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: moiré exciton
+2026-07-21 18:56:13.248 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: twisted bilayer
+2026-07-21 18:56:13.300 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: van der Waals heterostructure
+2026-07-21 18:56:13.350 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: 2D materials excitons
+2026-07-21 18:56:13.398 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: ultrafast spectroscopy
+2026-07-21 18:56:13.448 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: photoemission microscopy
+2026-07-21 18:56:13.513 | INFO     | app.agents.discovery:discover:36 - Found 53 papers
+2026-07-21 18:56:13.514 | INFO     | app.main:run:27 - Discovered 53 new papers
+2026-07-21 18:56:13.518 | INFO     | app.agents.ranking:rank_papers:33 - Embedding new papers
+2026-07-21 18:56:16.497 | INFO     | app.agents.ranking:rank_papers:95 - Ranked 53 papers
+2026-07-21 18:56:16.497 | INFO     | app.main:run:38 - 0.825 - Topology and compact molecular orbitals in twisted bilayer WSe$_2$
+2026-07-21 18:56:16.497 | INFO     | app.main:run:38 - 0.759 - Contrasting $Γ$- and K-Valley Moiré Physics in Twisted Monolayer/Bilayer WSe$_2$
+2026-07-21 18:56:16.497 | INFO     | app.main:run:38 - 0.743 - Excitonic structure in CsPbBr$_3$ nanocubes, nanorods and nanoplatelets: the effect of dimensionality
+2026-07-21 18:56:16.497 | INFO     | app.main:run:38 - 0.738 - Ab initio time-dependent GW approach for nonequilibrium exciton-phonon coupled dynamics across momentum space
+2026-07-21 18:56:16.497 | INFO     | app.main:run:38 - 0.733 - Quantitative Theory for the Amplitude of Fluorescence Quantum Beats from Geminate Triplet-Pair Fusion
+2026-07-21 18:56:16.497 | INFO     | app.main:run:38 - 0.725 - Driven-dissipative superconductivity in moiré heterostructure without attraction
+2026-07-21 18:56:16.497 | INFO     | app.main:run:38 - 0.721 - Excitonic effects in the photocarriers dynamics of two-dimensional materials
+2026-07-21 18:56:16.497 | INFO     | app.main:run:38 - 0.717 - Gate-tunable giant anomalous Hall effect in magnetic topological insulator bilayer
+2026-07-21 18:56:16.498 | INFO     | app.main:run:38 - 0.696 - Orbit-resolved spin holography: role of Coulomb focusing in target-dependent polarization
+2026-07-21 18:56:16.498 | INFO     | app.main:run:38 - 0.673 - Position-dependent tight-binding model for Li impurities in monolayer and bilayer graphene
+2026-07-21 18:56:16.498 | INFO     | app.main:run:50 - 8 papers above relevance threshold
+2026-07-21 19:48:18.391 | INFO     | app.main:run:93 - Number of Telegram messages generated: 3
+2026-07-21 19:48:18.391 | INFO     | app.main:run:100 - Telegram message 1 length: 3124
+2026-07-21 19:48:18.391 | INFO     | app.main:run:100 - Telegram message 2 length: 3684
+2026-07-21 19:48:18.391 | INFO     | app.main:run:100 - Telegram message 3 length: 996

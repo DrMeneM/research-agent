@@ -1,3 +1,4 @@
+import os
 from app.config import settings
 from app.notifications.bot import start_bot
 

@@ -28,5 +28,9 @@ class Settings:
 
     TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
 
+    MIN_RELEVANCE_SCORE = 0.7
+
+    ANALYSIS_LIMIT = 20
+
 
 settings = Settings()

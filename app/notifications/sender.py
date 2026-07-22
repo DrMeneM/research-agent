@@ -1,3 +1,5 @@
+import os
+import requests
 from app.config import settings
 
 
@@ -18,9 +20,6 @@ def send_message(message):
         "parse_mode": "HTML"
     }
 
-    response = requests.post(
-        url,
-        json=payload
-    )
+    response = requests.post(url,json=payload)
 
     response.raise_for_status()

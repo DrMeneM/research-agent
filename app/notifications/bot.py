@@ -27,13 +27,10 @@ def prepare_report(limit):
 
     return format_report(analyses)
 
-
 async def top(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
-    # default value
     limit = 5
 
-    # if user writes /top 20
     if context.args:
         try:
             limit = int(context.args[0])
@@ -43,32 +40,15 @@ async def top(update: Update, context: ContextTypes.DEFAULT_TYPE):
             )
             return
 
-    # avoid huge requests
-    if limit > 50:
-        limit = 50
+    limit = min(limit, 50)
 
-    papers = get_top_papers(limit=limit)
+    analyses = get_top_papers(limit)
 
-    if not papers:
+    if not analyses:
         await update.message.reply_text(
             "No analyzed papers available."
         )
         return
-
-    analyses = []
-
-    for paper in papers:
-        analyses.append(
-            {
-                "paper": {
-                    "title": paper["title"],
-                    "authors": paper["authors"],
-                    "url": paper["url"],
-                    "abstract": paper["abstract"]
-                },
-                "analysis": paper["analysis"]
-            }
-        )
 
     messages = format_report(analyses)
 
@@ -77,8 +57,6 @@ async def top(update: Update, context: ContextTypes.DEFAULT_TYPE):
             msg,
             disable_web_page_preview=False
         )
-
-
 
 async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
