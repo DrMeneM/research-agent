@@ -109,3 +109,51 @@
 2026-07-21 19:48:18.391 | INFO     | app.main:run:100 - Telegram message 1 length: 3124
 2026-07-21 19:48:18.391 | INFO     | app.main:run:100 - Telegram message 2 length: 3684
 2026-07-21 19:48:18.391 | INFO     | app.main:run:100 - Telegram message 3 length: 996
+2026-07-24 10:48:20.984 | INFO     | app.main:run:17 - Starting research agent
+2026-07-24 10:48:21.006 | INFO     | app.main:run:21 - Database initialized
+2026-07-24 10:48:21.011 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: moiré exciton
+2026-07-24 10:48:21.354 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: twisted bilayer
+2026-07-24 10:48:21.706 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: van der Waals heterostructure
+2026-07-24 10:48:22.160 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: 2D materials excitons
+2026-07-24 10:48:22.558 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: ultrafast spectroscopy
+2026-07-24 10:48:23.012 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: photoemission microscopy
+2026-07-24 10:48:23.409 | INFO     | app.agents.discovery:discover:36 - Found 45 papers
+2026-07-24 10:48:23.409 | INFO     | app.main:run:27 - Discovered 45 new papers
+2026-07-24 10:48:23.417 | INFO     | app.agents.ranking:rank_papers:33 - Embedding new papers
+2026-07-24 10:48:25.943 | INFO     | app.agents.ranking:rank_papers:95 - Ranked 45 papers
+2026-07-24 10:48:25.943 | INFO     | app.main:run:38 - 0.802 - Band Engineering of Exciton Polaritons in Resonant Polaritonic Metasurfaces
+2026-07-24 10:48:25.943 | INFO     | app.main:run:38 - 0.771 - Monte Carlo Studies of Twisted Bilayer Graphene: Strain and Thermal Fluctuations
+2026-07-24 10:48:25.943 | INFO     | app.main:run:38 - 0.727 - Proximity-induced charge transfer, strain and magnetic exchange in graphene/CrSBr heterostructure
+2026-07-24 10:48:25.943 | INFO     | app.main:run:38 - 0.723 - Analytical Retrieval of Material Parameters in Monolayer Transition-Metal Dichalcogenides Based on a Solvable Exciton Model
+2026-07-24 10:48:25.944 | INFO     | app.main:run:38 - 0.720 - Visualizing Microwave-Driven Dynamics of Antiskyrmions and Surface Skyrmions
+2026-07-24 10:48:25.944 | INFO     | app.main:run:38 - 0.713 - Lifetime effects and satellites in the photoelectron spectrum of platinum metal
+2026-07-24 10:48:25.944 | INFO     | app.main:run:38 - 0.708 - An integrated all-van der Waals nanobeam laser
+2026-07-24 10:48:25.944 | INFO     | app.main:run:38 - 0.705 - Direct Measurement of Exciton Dispersion in the Long-Wavelength Limit
+2026-07-24 10:48:25.944 | INFO     | app.main:run:38 - 0.693 - Supercurrent effect in a charge density wave intertwined superconductor
+2026-07-24 10:48:25.944 | INFO     | app.main:run:38 - 0.690 - Interlayer interactions reshape charge-density wave through electronic elasticity in 4H$_{\mathrm{b}}$-TaS$_2$
+2026-07-24 10:48:25.944 | INFO     | app.main:run:50 - 8 papers above relevance threshold
+2026-07-24 11:25:27.249 | INFO     | app.main:run:17 - Starting research agent
+2026-07-24 11:25:27.254 | INFO     | app.main:run:21 - Database initialized
+2026-07-24 11:25:27.258 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: moiré exciton
+2026-07-24 11:25:27.406 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: twisted bilayer
+2026-07-24 11:25:27.474 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: van der Waals heterostructure
+2026-07-24 11:25:27.562 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: 2D materials excitons
+2026-07-24 11:25:27.643 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: ultrafast spectroscopy
+2026-07-24 11:25:27.734 | INFO     | app.agents.discovery:discover:21 - Searching arXiv: photoemission microscopy
+2026-07-24 11:25:27.806 | INFO     | app.agents.discovery:discover:36 - Found 37 papers
+2026-07-24 11:25:27.806 | INFO     | app.main:run:27 - Discovered 37 new papers
+2026-07-24 11:25:27.813 | INFO     | app.agents.ranking:rank_papers:33 - Embedding new papers
+2026-07-24 11:25:29.732 | INFO     | app.agents.ranking:rank_papers:95 - Ranked 37 papers
+2026-07-24 11:25:29.732 | INFO     | app.main:run:38 - 0.693 - Supercurrent effect in a charge density wave intertwined superconductor
+2026-07-24 11:25:29.732 | INFO     | app.main:run:38 - 0.690 - Interlayer interactions reshape charge-density wave through electronic elasticity in 4H$_{\mathrm{b}}$-TaS$_2$
+2026-07-24 11:25:29.732 | INFO     | app.main:run:38 - 0.687 - A Thermodynamic Pinning Criterion for Two-Dimensional Structural Superlubricity
+2026-07-24 11:25:29.732 | INFO     | app.main:run:38 - 0.683 - Bistability of Exciton-Photon Microcavities in the Ultrastrong-Coupling Regime
+2026-07-24 11:25:29.732 | INFO     | app.main:run:38 - 0.671 - Stacking-tuned superconductivity and competing charge-density-wave states in NbSe$_2$
+2026-07-24 11:25:29.732 | INFO     | app.main:run:38 - 0.666 - An on-chip programmable mechano-quantum transducer
+2026-07-24 11:25:29.732 | INFO     | app.main:run:38 - 0.663 - Sequential Topological Superconductivity in a Square Lattice with Chiral Charge Density Waves
+2026-07-24 11:25:29.732 | INFO     | app.main:run:38 - 0.653 - Emergent ferromagnetism in the NiI$_2$-NbSe$_2$ van der Waals heterostructure
+2026-07-24 11:25:29.732 | INFO     | app.main:run:38 - 0.650 - Gaplessness indicator by topologically trivial twisting operators
+2026-07-24 11:25:29.732 | INFO     | app.main:run:38 - 0.650 - Probing the temperature dependence of dielectric function of ternary transition metal dichalcogenides: towards thermo-driven ultrathin photonic components
+2026-07-24 11:25:29.732 | INFO     | app.main:run:50 - 0 papers above relevance threshold
+2026-07-24 11:25:29.732 | INFO     | app.main:run:118 - Loaded 17 papers
+2026-07-24 11:25:29.732 | INFO     | app.main:run:119 - Research agent finished

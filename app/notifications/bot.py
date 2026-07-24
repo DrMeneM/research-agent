@@ -45,18 +45,13 @@ async def top(update: Update, context: ContextTypes.DEFAULT_TYPE):
     analyses = get_top_papers(limit)
 
     if not analyses:
-        await update.message.reply_text(
-            "No analyzed papers available."
-        )
+        await update.message.reply_text("No analyzed papers available.")
         return
 
     messages = format_report(analyses)
 
     for msg in messages:
-        await update.message.reply_text(
-            msg,
-            disable_web_page_preview=False
-        )
+        await update.message.reply_text(msg,disable_web_page_preview=False)
 
 async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
 

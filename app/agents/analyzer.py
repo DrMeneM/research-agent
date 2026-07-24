@@ -85,12 +85,7 @@ Analyze this paper according to the instructions above.
 def extract_json(text):
 
     # remove Qwen thinking block
-    text = re.sub(
-        r"<think>.*?</think>",
-        "",
-        text,
-        flags=re.DOTALL
-    )
+    text = re.sub(r"<think>.*?</think>","",text,flags=re.DOTALL)
 
     # remove markdown fences
     text = text.replace("```json", "").replace("```", "").strip()

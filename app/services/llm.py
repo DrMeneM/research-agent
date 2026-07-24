@@ -64,10 +64,7 @@ def ask(prompt):
         add_generation_prompt=True
     )
 
-    inputs = tokenizer(
-    text,
-    return_tensors="pt"
-    ).to(model.device)
+    inputs = tokenizer(text,return_tensors="pt").to(model.device)
 
     outputs = model.generate(
         **inputs,
@@ -76,16 +73,15 @@ def ask(prompt):
         pad_token_id=tokenizer.eos_token_id
     )
 
-    output = tokenizer.decode(
-        outputs[0],
-        skip_special_tokens=False
-    )
+    output = tokenizer.decode(outputs[0],skip_special_tokens=False)
 
     answer = output[len(text):]
 
     # Remove Qwen3 thinking block
-    if "<think>" in answer:
+    if "</think>" in answer:
         answer = answer.split("</think>", 1)[1]
+
+    answer = answer.strip()
 
     # Remove Qwen special tokens
     answer = answer.replace("<|im_end|>", "")
